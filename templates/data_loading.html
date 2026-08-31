@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Data Loading</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>📂 Dataset Information</h1>
+
+    {% if error %}
+
+        <div class="error">
+
+            {{ error }}
+
+        </div>
+
+    {% else %}
+
+        <div class="info-box">
+
+            <h2>Dataset Loaded Successfully ✅</h2>
+
+            <p>
+                <strong>Rows:</strong>
+                {{ rows }}
+            </p>
+
+            <p>
+                <strong>Columns:</strong>
+                {{ columns }}
+            </p>
+
+        </div>
+
+
+        <h2>Column Names</h2>
+
+        <ul>
+
+            {% for column in column_names %}
+
+                <li>{{ column }}</li>
+
+            {% endfor %}
+
+        </ul>
+
+
+        <h2>First 10 Records</h2>
+
+        <div class="table-container">
+
+            {{ data | safe }}
+
+        </div>
+
+    {% endif %}
+
+
+    <br>
+
+    <a href="/" class="button">
+        ← Home
+    </a>
+
+</div>
+
+</body>
+
+</html>

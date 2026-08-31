@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Placement Prediction Dashboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<header class="topbar">
+    <h1>🎓 Placement Prediction Dashboard</h1>
+</header>
+
+
+<div class="layout">
+
+    <!-- SIDEBAR -->
+
+    <nav class="sidebar">
+
+        <ul>
+
+            <li>
+                <a href="{{ url_for('index') }}"
+                   class="menu-item active">
+                    🏠 Dashboard
+                </a>
+            </li>
+
+            <li>
+                <a href="{{ url_for('data_loading') }}"
+                   class="menu-item">
+                    📁 Data Loading
+                </a>
+            </li>
+
+            <li>
+                <a href="{{ url_for('eda_page') }}"
+                   class="menu-item">
+                    📊 EDA
+                </a>
+            </li>
+
+            <li>
+                <a href="{{ url_for('prediction') }}"
+                   class="menu-item">
+                    🎯 Prediction
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="content">
+
+        <h2>Welcome 👋</h2>
+
+        <p>
+            Welcome to the Placement Prediction
+            Machine Learning Dashboard.
+        </p>
+
+
+        <!-- DASHBOARD CARDS -->
+
+        <div class="dashboard-cards">
+
+            <div class="card">
+
+                <div class="card-icon">
+                    📁
+                </div>
+
+                <div class="card-title">
+                    Data Loading
+                </div>
+
+                <div class="card-value">
+                    Ready
+                </div>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="card-icon">
+                    📊
+                </div>
+
+                <div class="card-title">
+                    EDA
+                </div>
+
+                <div class="card-value">
+                    Ready
+                </div>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="card-icon">
+                    🤖
+                </div>
+
+                <div class="card-title">
+                    Machine Learning
+                </div>
+
+                <div class="card-value">
+                    Ready
+                </div>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="card-icon">
+                    🎯
+                </div>
+
+                <div class="card-title">
+                    Prediction
+                </div>
+
+                <div class="card-value">
+                    Ready
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- WORKFLOW -->
+
+        <h3>Project Workflow</h3>
+
+        <div class="workflow">
+
+            <div class="workflow-step">
+                <span>1</span>
+                <h3>Data Loading</h3>
+                <p>
+                    Load and inspect the placement dataset.
+                </p>
+            </div>
+
+
+            <div class="workflow-step">
+                <span>2</span>
+                <h3>EDA</h3>
+                <p>
+                    Analyze the dataset using
+                    charts and statistics.
+                </p>
+            </div>
+
+
+            <div class="workflow-step">
+                <span>3</span>
+                <h3>Model Training</h3>
+                <p>
+                    Train machine learning models.
+                </p>
+            </div>
+
+
+            <div class="workflow-step">
+                <span>4</span>
+                <h3>Prediction</h3>
+                <p>
+                    Predict student placement.
+                </p>
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>
